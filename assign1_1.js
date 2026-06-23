@@ -1,0 +1,12 @@
+"use strict";
+let productName = "Mechanical Keyboard";
+let pricePerUnit = 1200;
+let quantity = 2;
+let isMember = true;
+let totalPrice = pricePerUnit * quantity;
+let discount = (totalPrice > 1000 || isMember) ? 0.10 : 0;
+let finalPrice = totalPrice - (totalPrice * discount);
+console.log(`Product: ${productName}, Quantity: ${quantity}`);
+console.log(`Total Price: ${totalPrice}`);
+console.log(`Discount Applied: ${discount > 0}`);
+console.log(`Final Price: ${finalPrice}`);
